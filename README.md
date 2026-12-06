@@ -31,3 +31,7 @@ Software engineer in Buenos Aires. Twelve years of code on GitHub: kernels, sock
 - **157 pull requests reviewed** for other people
 - Concurrency and hard bugs: reconnection races, transaction binding, SSL session context across threads
 - Systems foundations: a small [kernel in C and assembly](https://github.com/emariotti3/SISOP-KERN2), a socket library, MapReduce, a [networked multiplayer game in C++](https://github.com/czarnia/Megaman)
+
+### Recent activity
+
+![Contribution calendar and streaks](/github-metrics.svg)

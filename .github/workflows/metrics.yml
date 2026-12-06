@@ -15,6 +15,6 @@ jobs:
           token: ${{ secrets.METRICS_TOKEN }}
           filename: github-metrics.svg
           config_timezone: America/Argentina/Buenos_Aires
-          base: header, activity
+          base: ""
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
