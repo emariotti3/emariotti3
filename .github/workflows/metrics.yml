@@ -1,0 +1,20 @@
+name: Metrics
+on:
+  # Refresh once a day (03:00 UTC, midnight in Buenos Aires)
+  schedule: [{cron: "0 3 * * *"}]
+  # Allow running it by hand from the Actions tab
+  workflow_dispatch:
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: github-metrics.svg
+          config_timezone: America/Argentina/Buenos_Aires
+          base: header, activity
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
