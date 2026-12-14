@@ -4,7 +4,7 @@ Software engineer in Buenos Aires. Twelve years of code on GitHub: kernels, sock
 
 **[See my full résumé, built from my GitHub history →](https://emariotti3.github.io/)**
 
-📬 **Available for freelance projects**: backend services and APIs in Python, TypeScript or Java, integrations, data pipelines and Vue frontends. [Email me about your project](mailto:eugeniamariotti93@gmail.com?subject=Freelance%20project).
+📬 **Available for freelance projects**: backend services and APIs in Python, TypeScript or Java, integrations, data pipelines and Vue frontends. [Email me about your project](mailto:emariotti93@gmail.com?subject=Freelance%20project).
 
 ### Day to day
 
