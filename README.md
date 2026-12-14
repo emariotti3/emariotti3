@@ -4,7 +4,18 @@ Software engineer in Buenos Aires. Twelve years of code on GitHub: kernels, sock
 
 **[See my full résumé, built from my GitHub history →](https://emariotti3.github.io/)**
 
-📬 **Available for freelance projects**: backend services and APIs in Python, TypeScript or Java, integrations, data pipelines and Vue frontends. [Email me about your project](mailto:emariotti93@gmail.com?subject=Freelance%20project).
+> [!TIP]
+> ### 💼 Available for freelance projects
+>
+> I build things end to end: understanding the problem, building it, testing it and keeping it running in production.
+>
+> - **AI integrations** _(new)_: LLM features on top of your own data and APIs, tool calling, grounded answers that cite real numbers, agent workflows
+> - **Backend and APIs**: Python (Django, FastAPI), TypeScript (Node) or Java
+> - **Integrations**: connecting third-party systems reliably, with retries, idempotency and syncs that don't duplicate data
+> - **Data pipelines**: Kafka, Postgres, MongoDB, scheduled jobs
+> - **Frontends**: Vue and React interfaces and dashboards
+>
+> [![Email me about your project](https://img.shields.io/badge/Email_me_about_your_project-emariotti93%40gmail.com-2f81f7?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emariotti93@gmail.com?subject=Freelance%20project)
 
 ### Day to day
 
