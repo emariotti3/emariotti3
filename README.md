@@ -4,6 +4,8 @@ Software engineer in Buenos Aires. Twelve years of code on GitHub: kernels, sock
 
 **[See my full résumé, built from my GitHub history →](https://emariotti3.github.io/)**
 
+📬 **Available for freelance projects**: backend services and APIs in Python, TypeScript or Java, integrations, data pipelines and Vue frontends. [Email me about your project](mailto:eugeniamariotti93@gmail.com?subject=Freelance%20project).
+
 ### Day to day
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -27,7 +29,7 @@ Software engineer in Buenos Aires. Twelve years of code on GitHub: kernels, sock
 
 ### Highlights
 
-- **304 pull requests opened, 235 merged**, most of them to MuleSoft's Mule runtime and its connectors (DB, SFTP, FTP, JMS, HTTP, Email, Sockets)
+- **311 pull requests opened, 242 merged**, most of them to MuleSoft's Mule runtime and its connectors (DB, SFTP, FTP, JMS, HTTP, Email, Sockets)
 - **157 pull requests reviewed** for other people
 - Concurrency and hard bugs: reconnection races, transaction binding, SSL session context across threads
 - Systems foundations: a small [kernel in C and assembly](https://github.com/emariotti3/SISOP-KERN2), a socket library, MapReduce, a [networked multiplayer game in C++](https://github.com/czarnia/Megaman)
